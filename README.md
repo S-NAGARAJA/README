@@ -12,7 +12,5 @@ I'm a Student,<br>At BMS Institute of Technology & Management, Bengaluru,<br>Pur
 ![](https://streak-stats.demolab.com/?user=S-NAGARAJA&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=S-NAGARAJA&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=S-NAGARAJA&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
